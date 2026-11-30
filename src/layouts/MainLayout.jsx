@@ -1,27 +1,15 @@
-import { Link, Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
+import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
 
 export default function MainLayout() {
     return (
-        <div>
-            <header>
-                <h1>Pega Portfolio</h1>
-                <nav aria-label="Main Navigation">
-                    <Link to="/">Home</Link> |{" "}
-                    <Link to="/about">About</Link> |{" "}
-                    <Link to="/projects">Projects</Link> |{" "}
-                    <Link to="/contact">Contact</Link>
-                </nav>
-                <hr />
-            </header>
-
-            <main>
+        <div className="min-h-screen flex flex-col overflow-x-hidden">
+            <Navbar />
+            <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
                 <Outlet />
             </main>
-
-            <footer>
-                <hr />
-                <p>© 2026 Pega — IT-Elective 2 Portfolio Foundation</p>
-            </footer>
+            <Footer />
         </div>
     );
 }
