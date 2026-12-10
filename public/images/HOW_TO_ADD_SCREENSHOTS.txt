@@ -13,9 +13,9 @@ Place your real image files inside this folder (`public/images/`) using these ex
    - Referenced in `src/data/projectsData.js` as `/images/website-2.png`.
    - Recommended size: 1200x750px (16:10 aspect ratio) PNG or JPG.
 
-3. `profile.jpg`
+3. `profile.png`
    - Your personal profile portrait for the About page.
-   - Referenced in `src/pages/About.jsx` as `/images/profile.jpg`.
+   - Referenced in `src/pages/About.jsx` as `/images/profile.png`.
    - Recommended size: square or 4:5 portrait photo (at least 600x750px).
 
 REMINDER BEFORE SUBMITTING:

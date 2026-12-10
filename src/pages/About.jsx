@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 
-// [EDIT: Save your photo as public/images/profile.jpg or remove image block if not using a photo]
-const PROFILE_IMAGE_PATH = '/images/profile.jpg';
+// [EDIT: Save your photo as public/images/profile.png or remove image block if not using a photo]
+const PROFILE_IMAGE_PATH = '/images/profile.png';
 
 const SKILL_CATEGORIES = [
   {
@@ -69,7 +69,7 @@ export default function About() {
                   <p className="mt-1.5 max-w-xs text-xs leading-relaxed text-[#52525B]">
                     Save your portrait to{' '}
                     <code className="rounded bg-[#FFFFFF] px-1.5 py-0.5 text-[#27272A]">
-                      public/images/profile.jpg
+                      public/images/profile.png
                     </code>
                   </p>
                 </div>
