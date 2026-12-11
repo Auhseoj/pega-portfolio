@@ -8,7 +8,7 @@ const SKILL_CATEGORIES = [
   {
     category: 'Frontend',
     description: 'Core languages and frameworks I use to build responsive user interfaces.',
-    skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React', 'React Router', 'Tailwind CSS'],
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'React Router', 'Tailwind CSS'],
   },
   {
     category: 'UI/UX & Accessibility',
@@ -25,7 +25,7 @@ const SKILL_CATEGORIES = [
   {
     category: 'Tools & Deployment',
     description: 'Workflow, version control, and hosting tools for shipping production apps.',
-    skills: ['Vite', 'Git & GitHub', 'Vercel', 'VS Code', 'Chrome DevTools', 'npm'],
+    skills: ['Vite', 'Git & GitHub', 'Vercel', 'Render', 'VS Code', 'Chrome DevTools', 'npm'],
   },
 ];
 
@@ -109,15 +109,18 @@ export default function About() {
               </p>
 
               <p>
-                Through coursework and independent projects, I focus on translating ideas into
+                Through coursework and group or independent projects, I focus on translating ideas into
                 clean, responsive React applications backed by structured layouts, reusable
                 components, and maintainable CSS.
               </p>
 
               <p className="rounded-xl border border-dashed border-[#D4D4D8] bg-[#F9F8F6] p-4 text-sm text-[#27272A]">
-                [EDIT: Add personal background, interests, and development focus — for example, your
-                year level, favorite areas of frontend development, or career goals after
-                graduation.]
+                Born on August 22, 2006 my Zodiac Sign is Leo. My hobbies are playing Strategy/War games 
+                like Modded Total War and 5v5's like Valorant and Mobile Legends, my focused sport is Badminton.
+                Right now my career goal is to of course finish collegeto be able to get into a company that would 
+                help me improve my skills to of course aslo earn good money so that i would be able to travel outside
+                the Country and go to many different places whenever i'm able to. 
+
               </p>
             </div>
 

@@ -19,4 +19,4 @@ Place your real image files inside this folder (`public/images/`) using these ex
    - Recommended size: square or 4:5 portrait photo (at least 600x750px).
 
 REMINDER BEFORE SUBMITTING:
-Search the `src/` folder for `[EDIT:` to replace every personal placeholder (project names, descriptions, URLs, LinkedIn link, and bio details) with your real information.
+Search the `src/` folder for `[EDIT:` to replace every personal placeholder (project names, descriptions, URLs, contact number, and bio details) with your real information.

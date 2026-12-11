@@ -1,14 +1,14 @@
-import { contactData, isConfiguredUrl } from '../data/contactData';
+import { contactData, isConfiguredPhone, toTelHref } from '../data/contactData';
 
 export default function Footer() {
-  const hasLinkedin = isConfiguredUrl(contactData.linkedinUrl);
+  const hasPhone = isConfiguredPhone(contactData.phoneNumber);
 
   return (
     <footer className="w-full overflow-x-hidden border-t border-[#E4E4E7] bg-[#FFFFFF]">
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-5 py-8 text-sm text-[#52525B] sm:flex-row sm:px-8">
         <p>© 2026 Joeshua M. Pega. All rights reserved.</p>
 
-        <nav aria-label="Social Links" className="flex flex-wrap items-center gap-6">
+        <nav aria-label="Contact Links" className="flex flex-wrap items-center gap-6">
           <a
             href={contactData.emailHref}
             className="font-medium text-[#52525B] transition-colors hover:text-[#18181B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900"
@@ -23,22 +23,20 @@ export default function Footer() {
           >
             GitHub
           </a>
-          {hasLinkedin ? (
+          {hasPhone ? (
             <a
-              href={contactData.linkedinUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={toTelHref(contactData.phoneNumber)}
               className="font-medium text-[#52525B] transition-colors hover:text-[#18181B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900"
             >
-              LinkedIn
+              Contact Number
             </a>
           ) : (
             <a
               aria-disabled="true"
-              title={contactData.linkedinUrl}
+              title={contactData.phoneNumber}
               className="cursor-not-allowed font-medium text-[#52525B]/75"
             >
-              LinkedIn (Add URL)
+              Contact Number (Add Number)
             </a>
           )}
         </nav>

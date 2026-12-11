@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { contactData, isConfiguredUrl } from '../data/contactData';
+import { contactData, isConfiguredPhone, toTelHref } from '../data/contactData';
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const MIN_MESSAGE_LENGTH = 10;
@@ -16,7 +16,7 @@ export default function Contact() {
   const [alertMessage, setAlertMessage] = useState('');
   const [submittedName, setSubmittedName] = useState('');
 
-  const hasLinkedin = isConfiguredUrl(contactData.linkedinUrl);
+  const hasPhone = isConfiguredPhone(contactData.phoneNumber);
 
   const validateForm = () => {
     const nextErrors = {};
@@ -114,23 +114,25 @@ export default function Contact() {
           </p>
         </a>
 
-        {/* LinkedIn */}
-        {hasLinkedin ? (
+        {/* Contact Number */}
+        {hasPhone ? (
           <a
-            href={contactData.linkedinUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={toTelHref(contactData.phoneNumber)}
             className="group rounded-2xl border border-[#E4E4E7] bg-[#FFFFFF] p-5 transition-colors hover:border-[#18181B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900"
           >
-            <p className="text-xs font-medium tracking-wide text-[#52525B] uppercase">LinkedIn</p>
+            <p className="text-xs font-medium tracking-wide text-[#52525B] uppercase">
+              Contact Number
+            </p>
             <p className="mt-2 text-sm font-semibold text-[#18181B] group-hover:underline">
-              Connect on LinkedIn ↗
+              {contactData.phoneNumber}
             </p>
           </a>
         ) : (
           <div className="rounded-2xl border border-dashed border-[#D4D4D8] bg-[#FFFFFF] p-5">
-            <p className="text-xs font-medium tracking-wide text-[#52525B] uppercase">LinkedIn</p>
-            <p className="mt-2 text-sm font-medium text-[#27272A]">{contactData.linkedinUrl}</p>
+            <p className="text-xs font-medium tracking-wide text-[#52525B] uppercase">
+              Contact Number
+            </p>
+            <p className="mt-2 text-sm font-medium text-[#27272A]">{contactData.phoneNumber}</p>
           </div>
         )}
       </section>
